@@ -1,0 +1,60 @@
+:root {
+    --red: #a41623;
+    --orange: #f85e00;
+    --yellow: #e5ed06;
+    --green: #918450;
+    --primary-color: var(--red);
+    --secondary-color: var(--yellow);
+    --accent1-color: var(--orange);
+    --accent2-color: var(--green);
+}
+*{
+    box-sizing: border-box;
+}
+html{
+    font-size: 20px;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+h1,h2,h3,h4{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+header{
+    background-color: var(--orange);
+    color: var(--yellow);
+}
+header > h1 {
+    font-size: 3em;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: -.4em;
+    padding: .6em
+}
+#movies{
+    display:flex;
+    flex-wrap:wrap;
+    list-style-type:none;
+    padding-left:0;
+    background-color: var(--red);
+    color: white;
+}
+#movies > li{
+    padding: .5em;
+    border: 1px solid white;
+    flex: 1 0 auto;
+    cursor:pointer;
+}
+#movies > li:hover{
+    text-decoration: underline;
+}
+
+@media screen and (min-width: 800px){
+    #movies {
+        flex-direction: column;
+    }
+    main {
+        display: grid;
+        grid-template-columns: 236px auto;
+    }
+}
